@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link rel="stylesheet" href="style.html">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<script src="https://cdn.tailwindcss.com"></script>
+
+		<title>SpaceX Clone</title>
+
+	</head>
+
+	<body class="bg-black text-white">
+
+				 <nav class=" absolute top-0 left-0 w-full z-50">
+
+				  <div class="flex gap-6 items-center justify-between px-6  py-6">
+
+					<h1 class="text-white text-2xl font-bold tracking-widest">
+					  SPACEX
+					</h1>
+
+					<ul class="hidden lg:flex gap-12 mt-2 font-semibold uppercase text-sm">
+
+				<!-- Vehicles -->
+
+				<li class="relative group">
+
+				  <a href="#" class="flex items-center gap-1">
+					Vehicles
+				  </a>
+
+				  <!-- Dropdown -->
+
+				  <div
+					class="
+					absolute
+					left-0
+					top-full
+					pt-4
+
+					opacity-0
+					invisible
+					-translate-y-5
+
+					group-hover:opacity-100
+					group-hover:visible
+					group-hover:translate-y-0
+
+					transition-all
+					duration-500
+					ease-out
+					"
+				  >
+
+					<ul class="space-y-4 text-sm font-bold">
+
+					  <li>
+						<a href="#" class="hover:text-gray-400 transition">
+						  STARSHIP
+						</a>
+					  </li>
+
+					  <li>
+						<a href="#" class="hover:text-gray-400 transition">
+						  DRAGON
+						</a>
+					  </li>
+
+					  <li>
+						<a href="#" class="hover:text-gray-400 transition">
+						  FALCON 9
+						</a>
+					  </li>
+
+					  <li>
+						<a href="#" class="hover:text-gray-400 transition">
+						  FALCON HEAVY
+						</a>
+					  </li>
+
+					</ul>
+
+				  </div>
+
+				</li>
+
+				<li class="relative group">
+				  <a href="#" class="flex items-center gap-1">Human Spaceflight</a>
+					<!-- Dropdown -->
+
+				  <div
+					class="
+					absolute
+					left-0
+					top-full
+					pt-4
+
+					opacity-0
+					invisible
+					-translate-y-5
+
+					group-hover:opacity-100
+					group-hover:visible
+					group-hover:translate-y-0
+
+					transition-all
+					duration-500
+					ease-out
+					"
+				  >
+
+					<ul class="space-y-4 text-sm font-bold">
+
+					  <li>
+						<a href="#" class="hover:text-gray-400 transition">
+						  overview
+						</a>
+					  </li>
+
+					  <li>
+						<a href="#" class="hover:text-gray-400 transition">
+						  Space station
+						</a>
+					  </li>
+
+					  <li>
+						<a href="#" class="hover:text-gray-400 transition">
+						  earth orbit
+						</a>
+					  </li>
+
+					  <li>
+						<a href="#" class="hover:text-gray-400 transition">
+						  the moon
+						</a>
+					  </li>
+					  <li>
+						<a href="#" class="hover:text-gray-400 transition">
+						  mars & beyond
+						</a>
+					  </li>
+
+					</ul>
+
+				  </div>
+
+				</li>
+
+				<li>
+				  <a href="#">Starlink</a>
+				</li>
+
+				<li>
+				  <a href="#">Starshield</a>
+				</li>
+				<li>
+				  <a href="#">xAI</a>
+				</li>
+				<li>
+				  <a href="#">Terafab</a>
+				</li>
+				<li>
+				  <a href="#">Company</a>
+				</li>
+				<li>
+				  <a href="#">Shop</a>
+				</li>
+					
+					<li>	<div class="relative group inline-block">
+
+			  <!-- Button -->
+
+			  <button
+				class=" px-10 uppercase text-white text-xs border border-white py-1">
+				Upcoming Launches
+			  </button>
+
+			  <!-- Dropdown Panel -->
+
+			  <div
+				class="
+				absolute right-[-10%] top-10 w-[300px] h-[320px] opacity-0 invisible-translate-y-6 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-500 bg-black/90 backdrop-blur-md border border-gray-800 p-8 z-50">
+
+				<!-- Launch 1 -->
+
+				<div
+				  class="
+				  flex
+				  gap-6
+				  items-center
+				  pb-6
+				  border-b
+				  border-gray-700
+				  "
+				>
+
+				  <img
+					src="https://aerospaceamerica.aiaa.org/wp-content/uploads/2023/06/0723_Aero_Starship.jpg"
+					class="
+					w-20
+					h-20
+					object-cover
+					rounded-xl
+					"
+				  >
+
+				  <div>
+
+					<h3
+					  class="
+					  text-white
+					  text-sm
+					  font-bold
+					  "
+					>
+					  Starlink Mission
+					</h3>
+
+					<p class="text-gray-300 mt-2">
+					  June 10, 2026 19:30 - 23:30 India Time
+					</p>
+
+				  </div>
+
+				</div>
+
+				<!-- Launch 2 -->
+
+				<div
+				  class="
+				  flex
+				  gap-4
+				  items-center
+				  py-6
+				  border-b
+				  border-gray-700
+				  "
+				>
+
+				  <img
+					src="https://www.spacex.com/assets/images/vehicles/starship/mobile/starship_carousel2_card4_v2_m.jpg"
+					class="
+					w-20
+					h-20
+					object-cover
+					rounded-xl
+					"
+				  >
+
+				  <div>
+
+					<h3
+					  class="
+					  text-white
+					  text-sm
+					  font-bold
+					  "
+					>
+					  Starlink Mission
+					</h3>
+
+					<p class="text-gray-300 mt-2">
+					  June 12, 2026 17:57 - 21:57 India Time
+					</p>
+
+				  </div>
+
+				</div>
+
+				<!-- Footer -->
+
+				<div
+				  class="
+				  pt-6
+				  flex
+				  items-center
+				  gap-4
+				  text-gray-300
+				  text-sm
+				  uppercase
+				  font-semibold
+				  "
+				>
+
+				  <span><i class="ri-menu-line"></i></span>
+
+				  <a
+					href="#"
+					class="
+					hover:text-white
+					transition
+					"
+				  >
+					All Upcoming Launches
+				  </a>
+
+				</div>
+
+			  </div>
+
+			</div>	</li>
+
+
+			  </ul>
+				   <!-- Menu Button -->
+				   
+					
+						<button class="lg:hidden text-white text-3xl">
+							<i class="ri-menu-line"></i>
+						</button>
+
+				 
+
+						
+				  
+					
+
+			</div>
+			  
+
+
+				  </div>
+				  
+				  
+
+				</nav>
+				
+				
+					<section class="relative h-screen overflow-hidden">
+
+				  <!-- Background Video -->
+				  <video
+					autoplay
+					muted
+					loop
+					playsinline
+					class="absolute inset-0 w-full h-screen object-cover"
+				  >
+					<source src="first.mp4" type="video/mp4">
+				  </video>
+
+				  <!-- Dark Overlay -->
+				  
+
+				  <!-- Content -->
+				  <div class="absolute bottom-20 left-6 md:left-20 text-white z-10">
+
+					<p class="mt-4text-smsm:text-basemd:text-lgleading-relaxedmax-w-xl">
+					  Recent Launch
+					</p>
+
+					<h1 class="text-xl md:text-5xl font-bold uppercase max-w-3xl">
+					  Starship Flight Test
+					</h1>
+
+					<button
+					  class="mt-8 border border-white px-7 py-2 uppercase transition duration-300 hover:bg-white hover:text-black">
+					  Watch <i class="ri-arrow-right-long-line"></i>
+					</button>
+
+				  </div>
+
+				</section>
+							<section class="bg-black">
+
+			  <!-- DESKTOP VERSION -->
+
+			  <div class="hidden lg:block relative h-screen overflow-hidden">
+
+				<video
+				  autoplay
+				  muted
+				  loop
+				  playsinline
+				  class="absolute inset-0 w-full h-screen object-cover"
+				>
+				  <source src="mars.mp4" type="video/mp4">
+				</video>
+
+				<div
+				  class="
+				  absolute
+				  top-40
+				  left-40
+				  text-white
+				  z-10
+				  "
+				>
+
+				  <h1
+					class="
+					text-7xl
+					font-bold
+					uppercase
+					max-w-3xl
+					"
+				  >
+					Making life multiplanetary
+				  </h1>
+
+				  <p
+					class="
+					mt-4
+					text-lg
+					leading-relaxed
+					max-w-2xl
+					"
+				  >
+					SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not.
+				  </p>
+
+				  <button
+					  class="mt-8 border border-white px-7 py-2 uppercase transition duration-300 hover:bg-white hover:text-black">
+					Explore <i class="ri-arrow-right-long-line"></i>
+				  </button>
+
+				</div>
+
+			  </div>
+
+			  <!-- MOBILE VERSION -->
+
+			  <div class="lg:hidden">
+
+				<div class="flex">
+
+        <img
+          src="https://png.pngtree.com/png-vector/20240923/ourmid/pngtree-mars-planet-image-on-white-background-png-image_13888526.png"
+          alt="Mars"
+          class="w-[400px] sm:w-[300px] md:[400px] lg:w-[500px] mb-4 mt-4 rotate-mars"
+        >
+
+      </div>
+
+				<div class="px-6 py-8 text-white">
+
+				  <h1
+					class="
+					text-4xl
+					font-bold
+					uppercase
+					leading-tight
+					"
+				  >
+					Making life multiplanetary
+				  </h1>
+
+				  <p
+					class="
+					mt-5
+					text-base
+					text-gray-300
+					leading-relaxed
+					"
+				  >
+					SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not.
+				  </p>
+
+				  <button
+					class="mt-6 border border-white px-6 py-3 uppercase"
+				  >
+					Explore <i class="ri-arrow-right-long-line"></i>
+				  </button>
+				  
+				  
+				  
+
+				</div>
+				
+
+
+			  </div>
+
+			</section>
+						<section class="bg-black">
+
+			  <!-- Desktop Layout -->
+
+			  <div class="hidden lg:block relative h-screen">
+
+				<video
+				  autoplay
+				  muted
+				  loop
+				  playsinline
+				  class="absolute inset-0 w-full h-full object-cover"
+				>
+				  <source src="second.mp4" type="video/mp4">
+				</video>
+
+				<div
+				  class="
+				  absolute
+				  top-1/2
+				  right-20
+				  -translate-y-1/2
+				  text-white
+				  max-w-xl
+				  z-10
+				  "
+				>
+
+				  <h1 class="text-4xl font-bold uppercase">
+					Revolutionizing Space Technology
+				  </h1>
+
+				  <p class="mt-6 text-lg leading-relaxed">
+					SpaceX's Starship spacecraft and Super Heavy rocket is a fully reusable transportation system designed to carry both crew and cargo to Earth orbit, the Moon, Mars, and beyond.
+				  </p>
+
+				  <button
+					  class="mt-8 border border-white px-7 py-2 uppercase transition duration-300 hover:bg-white hover:text-black">
+					Learn More <i class="ri-arrow-right-long-line"></i>
+				  </button>
+
+				</div>
+
+			  </div>
+
+			  <!-- Mobile Layout -->
+
+			  <div class="lg:hidden mb-6">
+
+				<video
+				  autoplay
+				  muted
+				  loop
+				  playsinline
+				  class="w-full h-[400px] object-cover"
+				>
+				  <source src="second.mp4" type="video/mp4">
+				</video>
+
+				<div class="bg-black text-white px-6 mt-[-10%]">
+
+				  <h1
+					class="
+					text-4xl
+					font-bold
+					uppercase
+					leading-tight
+					"
+				  >
+					Revolutionizing Space Technology
+				  </h1>
+
+				  <p
+					class="
+					mt-5
+					text-base
+					text-gray-300
+					leading-relaxed
+					"
+				  >
+					SpaceX's Starship spacecraft and Super Heavy rocket is a fully reusable transportation system designed to carry both crew and cargo to Earth orbit, the Moon, Mars, and beyond.
+				  </p>
+
+				  <button
+					class="mt-6 border border-white px-6 py-3 uppercase"
+				  >
+					Learn More <i class="ri-arrow-right-long-line"></i>
+				  </button>
+
+				</div>
+
+			  </div>
+
+			</section>
+			<section class="bg-black">
+
+			  <!-- DESKTOP VERSION -->
+
+			  <div class="hidden lg:block relative h-screen overflow-hidden">
+
+				<video
+				  autoplay
+				  muted
+				  loop
+				  playsinline
+				  class="absolute inset-0 w-full h-full object-cover"
+				>
+				  <source src="third.mp4" type="video/mp4">
+				</video>
+
+				<div
+				  class="
+				  absolute
+				  top-40
+				  left-40
+				  text-white
+				  z-10
+				  "
+				>
+
+				  <h1
+					class="
+					text-4xl
+					font-bold
+					uppercase
+					max-w-3xl
+					"
+				  >
+				   World’s leading launch service provider
+				  </h1>
+
+				  <p
+					class="
+					mt-4
+					text-lg
+					leading-relaxed
+					max-w-2xl
+					"
+				  >
+					SpaceX leads the world in launches with its reliable, reusable rockets and is developing the fully and rapidly reusable rockets necessary to transform humanity’s ability to access space into something as routine as air travel.
+				  </p>
+
+				  <button
+					  class="mt-8 border border-white px-7 py-2 uppercase transition duration-300 hover:bg-white hover:text-black">
+					reserve your ride <i class="ri-arrow-right-long-line"></i>
+				  </button>
+
+				</div>
+
+			  </div>
+
+			  <!-- MOBILE VERSION -->
+
+			  <div class="lg:hidden">
+
+				<video
+				  autoplay
+				  muted
+				  loop
+				  playsinline
+				  class="w-full h-[500px] object-cover"
+				>
+				  <source src="third.mp4" type="video/mp4">
+				</video>
+
+				<div class="px-6 py-8 text-white mt-[-10%]">
+
+				  <h1
+					class="
+					text-4xl
+					font-bold
+					uppercase
+					leading-tight
+					"
+				  >
+					World’s leading launch service provider
+				  </h1>
+
+				  <p
+					class="
+					mt-5
+					text-base
+					text-gray-300
+					leading-relaxed
+					"
+				  >
+					SpaceX leads the world in launches with its reliable, reusable rockets and is developing the fully and rapidly reusable rockets necessary to transform humanity’s ability to access space into something as routine as air travel.
+				  </p>
+
+				  <button
+					class="mt-6 border border-white px-6 py-3 uppercase"
+				  >
+					reserve your ride <i class="ri-arrow-right-long-line"></i>
+				  </button>
+
+				</div>
+
+			  </div>
+
+			</section>
+							<section class="bg-black">
+
+			  <!-- DESKTOP VERSION -->
+
+			  <div class="hidden lg:flex relative min-h-screen items-center">
+
+				<!-- Image -->
+
+				<div class="w-1/2">
+
+				  <img
+					src="https://www.popsci.com/wp-content/uploads/2024/05/06/suit.jpg?quality=85&w=2000"
+					alt=""
+					class="w-full h-screen object-cover"
+				  >
+
+				</div>
+
+				<!-- Text -->
+
+				<div class="w-1/2 px-16 text-white">
+
+				  <h1
+					class="
+					text-4xl
+					font-bold
+					uppercase
+					leading-tight
+					"
+				  >
+					Advancing Human Spaceflight
+				  </h1>
+
+				  <p
+					class="
+					mt-6
+					text-lg
+					text-gray-300
+					leading-relaxed
+					max-w-2xl
+					"
+				  >
+					Since returning human spaceflight capabilities to the United States in 2020,
+					SpaceX is helping build a new era where not just hundreds of people, but
+					thousands and ultimately millions will be able to explore space.
+				  </p>
+
+				  <button
+					  class="mt-8 border border-white px-7 py-2 uppercase transition duration-300 hover:bg-white hover:text-black">
+					Join A Mission <i class="ri-arrow-right-long-line"></i>
+				  </button>
+
+				</div>
+
+			  </div>
+
+			  <!-- MOBILE VERSION -->
+
+			  <div class="lg:hidden">
+
+				<!-- Image -->
+
+				<img
+				  src="https://www.popsci.com/wp-content/uploads/2024/05/06/suit.jpg?quality=85&w=2000"
+				  alt=""
+				  class="w-full h-[500px] object-cover"
+				>
+
+				<!-- Text -->
+
+				<div class="px-6 py-8 text-white mt-[-10%]">
+
+				  <h1
+					class="
+					text-4xl
+					font-bold
+					uppercase
+					leading-tight
+					"
+				  >
+					Advancing Human Spaceflight
+				  </h1>
+
+				  <p
+					class="
+					mt-5
+					text-base
+					text-gray-300
+					leading-relaxed
+					"
+				  >
+					Since returning human spaceflight capabilities to the United States in 2020,
+					SpaceX is helping build a new era where not just hundreds of people, but
+					thousands and ultimately millions will be able to explore space.
+				  </p>
+
+				  <button
+					class="mt-6 border border-white px-6 py-3 uppercase"
+				  >
+					Join A Mission <i class="ri-arrow-right-long-line"></i>
+				  </button>
+
+				</div>
+
+			  </div>
+
+			</section>
+
+							<section class="bg-black">
+
+			  <!-- DESKTOP VERSION -->
+
+			  <div class="hidden lg:block relative h-screen overflow-hidden">
+
+				<video
+				  autoplay
+				  muted
+				  loop
+				  playsinline
+				  class="absolute inset-0 w-full h-full object-cover"
+				>
+				  <source src="six.mp4" type="video/mp4">
+				</video>
+
+				<div
+				  class="
+				  absolute
+				  top-40
+				  left-40
+				  text-white
+				  z-10
+				  "
+				>
+
+				  <h1
+					class="
+					text-4xl
+					font-bold
+					uppercase
+					max-w-3xl
+					"
+				  >
+					Delivering High-Speed Internet From Space
+				  </h1>
+
+				  <p
+					class="
+					mt-4
+					text-lg
+					leading-relaxed
+					max-w-2xl
+					"
+				  >
+					Starlink is the world’s most advanced satellite constellation in
+					low-Earth orbit, delivering reliable broadband internet capable of
+					supporting streaming, online gaming, video calls, and more.
+				  </p>
+
+				  <button
+					  class="mt-8 border border-white px-7 py-2 uppercase transition duration-300 hover:bg-white hover:text-black">
+					Order Now <i class="ri-arrow-right-long-line"></i>
+				  </button>
+
+				</div>
+
+			  </div>
+
+			  <!-- MOBILE VERSION -->
+
+			  <div class="lg:hidden">
+
+				<video
+				  autoplay
+				  muted
+				  loop
+				  playsinline
+				  class="w-full h-[500px] object-cover"
+				>
+				  <source src="six.mp4" type="video/mp4">
+				</video>
+
+				<div class="px-6 py-8 text-white mt-[-10%]">
+
+				  <h1
+					class="
+					text-4xl
+					font-bold
+					uppercase
+					leading-tight
+					"
+				  >
+					Delivering High-Speed Internet From Space
+				  </h1>
+
+				  <p
+					class="
+					mt-5
+					text-base
+					text-gray-300
+					leading-relaxed
+					"
+				  >
+					Starlink is the world’s most advanced satellite constellation in
+					low-Earth orbit, delivering reliable broadband internet capable of
+					supporting streaming, online gaming, video calls, and more.
+				  </p>
+
+				  <button
+					class="mt-6 border border-white px-6 py-3 uppercase"
+				  >
+					Order Now <i class="ri-arrow-right-long-line"></i>
+				  </button>
+
+				</div>
+
+			  </div>
+
+			</section>
+			<section >
+				<div class="flex flex-wrap gap-14 items-center justify-between px-6  py-2">
+					<div>
+						<img src="https://energyjournal.africa/public/site/images/assafspu/x-twitter.png" class="w-[40px]">
+					</div>
+					<div class="flex gap-8">
+						<p>Careers</p>
+						<p>Updates</p>
+						<p>Privacy Policy</p>
+						<p>Suppliers</p>
+					</div>
+					<div class="items-center">
+						© 2026 SpaceX
+					</div>
+				</div>
+			</section>
+
+
+	</body>
+</html>
